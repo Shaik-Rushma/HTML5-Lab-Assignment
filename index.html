@@ -1,0 +1,820 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HTML5 Lab Assignment | Shaik Rushma</title>
+</head>
+
+<body>
+
+    <header>
+        <h1>HTML5 Lab Assignment</h1>
+        <p>From HTML Fundamentals to Advanced HTML Components</p>
+        <p><strong>Submitted by: Shaik Rushma</strong></p>
+        <p>Roll Number: 250200098</p>
+        <p>Department: Computing</p>
+    </header>
+
+    <hr>
+
+   
+
+    <nav>
+        <a href="#basics">HTML Basics</a> |
+        <a href="#semantic">Semantic Elements</a> |
+        <a href="#lists">Lists</a> |
+        <a href="#tables">Tables</a> |
+        <a href="#forms">Forms</a> |
+        <a href="#media">Multimedia</a> |
+        <a href="#advanced">Advanced HTML5</a>
+    </nav>
+
+    <hr>
+
+    <main>
+
+
+        <section id="basics">
+            <h2>1. HTML Fundamentals and Text Formatting</h2>
+
+            <h3>Hello World!</h3>
+            <p>This is my first HTML webpage.</p>
+
+            <h3>HTML Link</h3>
+            <a href="https://www.google.com"
+               target="_blank"
+               rel="noopener noreferrer">
+                Open Google
+            </a>
+
+            <h3>Line Break</h3>
+            <p>
+                Hello Students!<br>
+                Welcome to HTML5.<br>
+                Start Learning Today.
+            </p>
+
+            <h3>Text Formatting</h3>
+        
+            <p><small>Small Text</small></p>
+            <p><strong>Important Text</strong></p>
+            <p><em>Emphasized Text</em></p>
+
+            <h3>Headings and Paragraphs</h3>
+            <h4>Introduction</h4>
+            <p>HTML is a markup language.</p>
+
+            <hr>
+
+            <h4>CSS</h4>
+            <p>CSS is used for styling webpages.</p>
+
+            <h3>Subscript and Superscript</h3>
+            <p>Water: H<sub>2</sub>O</p>
+            <p>Mathematics: x<sup>2</sup></p>
+
+            <h3>Preformatted Text</h3>
+            <pre>
+Name       : Shaik Rushma
+Roll Number: 250200098
+Department : Computing
+Subject    : HTML5
+            </pre>
+        </section>
+
+        <hr>
+
+
+
+        <section id="semantic">
+            <h2>2. Semantic HTML Elements</h2>
+
+            <header>
+                <h3>My Website</h3>
+                <p>Welcome to my website.</p>
+            </header>
+
+            <nav>
+                <a href="#home">Home</a> |
+                <a href="#about">About</a> |
+                <a href="#contact">Contact</a>
+            </nav>
+
+            <main>
+                <section id="home">
+                    <h3>Welcome</h3>
+                    <p>This is the main content of the website.</p>
+                </section>
+
+                <section id="about">
+                    <h3>About HTML</h3>
+                    <p>HTML is used to create web pages.</p>
+                </section>
+
+                <article>
+                    <h3>Introduction to HTML5</h3>
+                    <p>
+                        HTML5 provides modern elements
+                        for creating web pages.
+                    </p>
+                </article>
+
+                <aside>
+                    <h3>Related Topics</h3>
+                    <p>Learn CSS and JavaScript.</p>
+                </aside>
+            </main>
+
+            <footer id="contact">
+                <p>Copyright 2026 My Website</p>
+                <p>Contact: info@example.com</p>
+            </footer>
+
+            <h3>Div and Span Elements</h3>
+
+            <div>
+                <h4>Student Details</h4>
+                <p>Name: Shaik Rushma</p>
+                <p>Department: Computing</p>
+            </div>
+
+            <div>Block Element</div>
+            <p>Paragraph Element</p>
+            <h4>Heading Element</h4>
+            <section>Section Element</section>
+
+            <p>
+                <span>Inline Element</span>
+                <a href="#">Link</a>
+                <strong>Important</strong>
+                <em>Emphasized</em>
+            </p>
+
+            <h3>Student Information Using Span</h3>
+
+            <div>
+                <p>Name: <span>Shaik Rushma</span></p>
+                <p>Course: <span>B.Tech CSE</span></p>
+            </div>
+
+            <h3>ID and Class Attributes</h3>
+
+            <div id="student-details">
+                Student Information
+            </div>
+
+            <div class="student">Student 1</div>
+            <div class="student">Student 2</div>
+
+            <h3>Div and Semantic Layout Comparison</h3>
+
+            <div id="header">Header</div>
+            <div id="navigation">Navigation</div>
+            <div id="main">Main Content</div>
+            <div id="footer">Footer</div>
+
+            <header>Header</header>
+            <nav>Navigation</nav>
+            <main>Main Content</main>
+            <footer>Footer</footer>
+
+            <h3>Image as a Link</h3>
+
+            <a href="https://www.google.com"
+               target="_blank"
+               rel="noopener noreferrer">
+                Google
+            </a>
+
+            <br><br>
+
+            <a href="https://www.google.com">
+                <img src="google.avif"
+                     alt="Google Website"
+                     width="100">
+            </a>
+        </section>
+
+        <hr>
+
+        <section id="lists">
+            <h2>3. HTML Lists</h2>
+
+            <h3>Unordered List - Fruit List</h3>
+            <ul>
+                <li>Apple</li>
+                <li>Mango</li>
+                <li>Orange</li>
+                <li>Banana</li>
+            </ul>
+
+            <h3>Ordered List - Daily Activities</h3>
+            <ol>
+                <li>Wake Up</li>
+                <li>Study</li>
+                <li>Exercise</li>
+                <li>Sleep</li>
+            </ol>
+
+            <h3>Ordered List with Alphabetical Type</h3>
+            <ol type="A">
+                <li>HTML</li>
+                <li>CSS</li>
+                <li>JavaScript</li>
+            </ol>
+
+            <h3>Ordered List with Starting Number</h3>
+            <ol start="5">
+                <li>Python</li>
+                <li>Java</li>
+            </ol>
+
+            <h3>Description List</h3>
+            <dl>
+                <dt>HTML</dt>
+                <dd>Structures web pages.</dd>
+
+                <dt>CSS</dt>
+                <dd>Styles web pages.</dd>
+
+                <dt>JavaScript</dt>
+                <dd>Adds interactivity.</dd>
+            </dl>
+
+            <h3>Nested List</h3>
+            <ul>
+                <li>Programming Languages
+                    <ul>
+                        <li>Python</li>
+                        <li>Java</li>
+                        <li>C++</li>
+                    </ul>
+                </li>
+
+                <li>Web Technologies
+                    <ul>
+                        <li>HTML</li>
+                        <li>CSS</li>
+                        <li>JavaScript</li>
+                    </ul>
+                </li>
+            </ul>
+        </section>
+
+        <hr>
+
+        
+
+        <section id="tables">
+            <h2>4. HTML Tables</h2>
+
+            <h3>Basic Student Table</h3>
+
+            <table border="1">
+                <tr>
+                    <th>Name</th>
+                    <th>Roll No</th>
+                </tr>
+
+                <tr>
+                    <td>Arjun</td>
+                    <td>250200111</td>
+                </tr>
+
+                <tr>
+                    <td>Nitish</td>
+                    <td>250200112</td>
+                </tr>
+
+                <tr>
+                    <td><strong>Shaik Rushma</strong></td>
+                    <td><strong>250200098</strong></td>
+                </tr>
+            </table>
+
+            <h3>Student Marks Table</h3>
+
+            <table border="1">
+                <caption>Student Marks</caption>
+
+                <thead>
+                    <tr>
+                        <th>Name</th>
+                        <th>Marks</th>
+                    </tr>
+                </thead>
+
+                <tbody>
+                    <tr>
+                        <td>Arjun</td>
+                        <td>90</td>
+                    </tr>
+
+                    <tr>
+                        <td>Nitish</td>
+                        <td>95</td>
+                    </tr>
+
+                    <tr>
+                        <td><strong>Shaik Rushma</strong></td>
+                        <td><strong>99</strong></td>
+                    </tr>
+                </tbody>
+
+                <tfoot>
+                    <tr>
+                        <td>Average</td>
+                        <td>95.5</td>
+                    </tr>
+                </tfoot>
+            </table>
+
+            <h3>Table Using Colspan</h3>
+
+            <table border="1">
+                <tr>
+                    <th>Name</th>
+                    <th>Roll No</th>
+                    <th>Department</th>
+                </tr>
+
+                <tr>
+                    <td>Arjun</td>
+                    <td>101</td>
+                    <td>CSE</td>
+                </tr>
+
+                <tr>
+                    <td colspan="3">
+                        Student Information Complete
+                    </td>
+                </tr>
+
+                <tr>
+                    <td colspan="2">Combined Cell</td>
+                    <td>CSE</td>
+                </tr>
+            </table>
+
+            <h3>Table Using Rowspan</h3>
+
+            <table border="1">
+                <tr>
+                    <th>Department</th>
+                    <th>Student</th>
+                </tr>
+
+                <tr>
+                    <td rowspan="2">CSE</td>
+                    <td>Arjun</td>
+                </tr>
+
+                <tr>
+                    <td>Nitish</td>
+                </tr>
+            </table>
+        </section>
+
+        <hr>
+        <section id="forms">
+            <h2>5. HTML Forms and Input Elements</h2>
+
+            <h3>Different Input Types</h3>
+
+            <form>
+                <p>
+                    <input type="text"
+                           placeholder="Enter Your Name">
+                </p>
+
+                <p>
+                    <input type="password"
+                           placeholder="Enter Password">
+                </p>
+
+                <p>
+                    <input type="email"
+                           placeholder="Enter Email">
+                </p>
+
+                <p>
+                    <input type="number"
+                           placeholder="Enter Age">
+                </p>
+
+                <p>
+                    <input type="date">
+                </p>
+
+                <p>
+                    <input type="file">
+                </p>
+            </form>
+
+            <h3>Label and Text Input</h3>
+
+            <form>
+                <label for="username">Username:</label>
+                <input type="text"
+                       id="username"
+                       name="username">
+            </form>
+
+            <h3>Radio Buttons</h3>
+
+            <form>
+                <p>Select Your Class:</p>
+
+                <label for="class10">
+                    <input type="radio"
+                           name="class"
+                           id="class10"
+                           value="Class 10">
+                    Class 10
+                </label>
+
+                <label for="class12">
+                    <input type="radio"
+                           name="class"
+                           id="class12"
+                           value="Class 12">
+                    Class 12
+                </label>
+            </form>
+
+            <h3>Checkboxes</h3>
+
+            <form>
+                <p>Select Your Skills:</p>
+
+                <label for="python">
+                    <input type="checkbox"
+                           id="python"
+                           name="skills"
+                           value="Python">
+                    Python
+                </label>
+
+                <label for="java">
+                    <input type="checkbox"
+                           id="java"
+                           name="skills"
+                           value="Java">
+                    Java
+                </label>
+
+                <label for="html">
+                    <input type="checkbox"
+                           id="html"
+                           name="skills"
+                           value="HTML">
+                    HTML
+                </label>
+            </form>
+
+            <h3>Textarea</h3>
+
+            <form>
+                <label for="feedback">
+                    Enter Your Feedback:
+                </label>
+                <br>
+
+                <textarea id="feedback"
+                          name="feedback"
+                          rows="5"
+                          cols="40"
+                          placeholder="Enter feedback here"></textarea>
+            </form>
+
+            <h3>Dropdown List</h3>
+
+            <form>
+                <label for="city">Select Your City:</label>
+
+                <select name="city" id="city">
+                    <option value="Delhi">Delhi</option>
+                    <option value="Mumbai">Mumbai</option>
+                    <option value="Bangalore">Bangalore</option>
+                    <option value="Chennai">Chennai</option>
+                </select>
+            </form>
+
+            <h3>Fieldset and Legend</h3>
+
+            <form>
+                <fieldset>
+                    <legend>Personal Details</legend>
+
+                    <label for="personal-name">Name:</label>
+                    <input type="text"
+                           id="personal-name"
+                           name="name">
+
+                    <br><br>
+
+                    <label for="personal-email">Email:</label>
+                    <input type="email"
+                           id="personal-email"
+                           name="email">
+                </fieldset>
+            </form>
+
+            <h3>HTML Buttons</h3>
+
+            <form>
+                <button type="button">Click Me</button>
+                <button type="submit">Submit Form</button>
+                <button type="reset">Reset Form</button>
+            </form>
+
+            <h3>Form Validation</h3>
+
+            <form>
+                <label for="validation-email">Email:</label>
+                <input type="email"
+                       id="validation-email"
+                       name="email"
+                       required>
+
+                <br><br>
+
+                <label for="validation-age">Age:</label>
+                <input type="number"
+                       id="validation-age"
+                       name="age"
+                       min="18"
+                       max="60"
+                       required>
+
+                <br><br>
+
+                <button type="submit">Register</button>
+            </form>
+
+            <h3>Student Registration Form</h3>
+
+            <form>
+                <label for="student-name">Full Name:</label>
+                <input type="text"
+                       id="student-name"
+                       name="name"
+                       placeholder="Enter Name"
+                       required>
+
+                <br><br>
+
+                <label for="student-email">Email:</label>
+                <input type="email"
+                       id="student-email"
+                       name="email"
+                       required>
+
+                <br><br>
+
+                <label for="student-password">Password:</label>
+                <input type="password"
+                       id="student-password"
+                       name="password"
+                       required>
+
+                <br><br>
+
+                <p>Select Gender:</p>
+
+                <label>
+                    <input type="radio"
+                           name="gender"
+                           value="Male">
+                    Male
+                </label>
+
+                <label>
+                    <input type="radio"
+                           name="gender"
+                           value="Female">
+                    Female
+                </label>
+
+                <br><br>
+
+                <p>Select Skills:</p>
+
+                <label>
+                    <input type="checkbox"
+                           name="skills"
+                           value="Python">
+                    Python
+                </label>
+
+                <label>
+                    <input type="checkbox"
+                           name="skills"
+                           value="HTML">
+                    HTML
+                </label>
+
+                <label>
+                    <input type="checkbox"
+                           name="skills"
+                           value="Java">
+                    Java
+                </label>
+
+                <br><br>
+
+                <label for="registration-city">
+                    Select City:
+                </label>
+
+                <select id="registration-city" name="city">
+                    <option value="Delhi">Delhi</option>
+                    <option value="Mumbai">Mumbai</option>
+                    <option value="Chennai">Chennai</option>
+                    <option value="Bangalore">Bangalore</option>
+                </select>
+
+                <br><br>
+
+                <label for="registration-feedback">
+                    Feedback:
+                </label>
+                <br>
+
+                <textarea id="registration-feedback"
+                          name="feedback"
+                          rows="4"
+                          cols="30"></textarea>
+
+                <br><br>
+
+                <button type="submit">Register</button>
+                <button type="reset">Reset</button>
+            </form>
+
+            <p>
+                Note: These forms demonstrate HTML input elements
+                and validation. They do not store or submit data
+                to a working server.
+            </p>
+        </section>
+
+        <hr>
+
+        <section id="media">
+            <h2>6. HTML Multimedia Elements</h2>
+
+            <h3>Iframe Example</h3>
+<h3>Iframe Example</h3>
+
+<iframe
+    width="560"
+    height="315"
+    src="https://www.youtube.com/embed/jfKfPfyJRdk"
+    title="YouTube Video"
+    allowfullscreen>
+</iframe>
+
+            <h3>Video Element</h3>
+
+            <video src="myVideo.mp4"
+                   width="500"
+                   controls>
+                Your browser does not support video.
+            </video>
+
+            <h3>Video with Poster Image</h3>
+
+            <video width="500"
+                   height="300"
+                   controls
+                   poster="thumbnail.jpg">
+
+                <source src="myVideo.mp4"
+                        type="video/mp4">
+
+                Your browser does not support the video element.
+            </video>
+
+            <h3>Autoplay, Muted and Loop Video</h3>
+
+            <video width="500"
+                   autoplay
+                   muted
+                   loop
+                   playsinline>
+
+                <source src="video.mp4"
+                        type="video/mp4">
+
+                Your browser does not support the video element.
+            </video>
+
+            <h3>Audio Element</h3>
+
+            <audio controls>
+                <source src="music.mp3"
+                        type="audio/mpeg">
+
+                Your browser does not support audio.
+            </audio>
+
+            <h3>Figure and Figcaption</h3>
+
+            <figure>
+                <img src="computer.jpg"
+                     alt="Computer"
+                     width="300">
+
+                <figcaption>
+                    Figure 1: A Computer System
+                </figcaption>
+            </figure>
+
+            <h3>YouTube Video 1</h3>
+
+            <iframe width="560" height="315"
+src="https://www.youtube.com/embed/aqz-KE-bpKQ"
+title="Big Buck Bunny"
+allowfullscreen>
+</iframe>
+
+            <h3>YouTube Video 2</h3>
+
+            <iframe width="560" height="315" src="https://www.youtube.com/embed/tysDxjfgLMg?si=xuNx9Z6lzX_uqRW3" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+            <h3>YouTube Video 3</h3>
+<iframe width="560" height="315" src="https://www.youtube.com/embed/UIf-SlmMays?si=oev_PdYkhafyU1Tq" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>        </section>
+
+        <hr>
+
+
+        
+
+        <section id="advanced">
+            <h2>7. Advanced HTML5 Elements</h2>
+
+            <h3>Details and Summary</h3>
+
+            <details>
+                <summary>What is HTML?</summary>
+
+                <p>
+                    HTML is a markup language used to
+                    structure webpages.
+                </p>
+            </details>
+
+            <h3>Progress Element</h3>
+
+            <label for="course">Course Completion:</label>
+            <progress id="course"
+                      value="70"
+                      max="100">
+            </progress>
+
+            <h3>Meter Element</h3>
+
+            <label for="marks">Student Performance:</label>
+            <meter id="marks"
+                   value="85"
+                   min="0"
+                   max="100">
+            </meter>
+
+            <h3>Mark Element</h3>
+
+            <p>
+                HTML is a <mark>markup language</mark>.
+            </p>
+
+            <h3>Time Element</h3>
+
+            <p>
+                Examination Date:
+                <time datetime="2026-12-15">
+                    15 December 2026
+                </time>
+            </p>
+        </section>
+
+    </main>
+
+    <hr>
+
+    <footer>
+        <h2>Assignment Submitted By</h2>
+
+        <p><strong>Name:</strong> Shaik Rushma</p>
+        <p><strong>Roll Number:</strong> 250200098</p>
+        <p><strong>Department:</strong> Computing</p>
+        <p><strong>Subject:</strong> HTML5</p>
+
+        <p>Copyright &copy; 2026 HTML5 Lab Assignment</p>
+    </footer>
+
+</body>
+</html>
